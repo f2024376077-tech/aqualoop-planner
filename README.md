@@ -1,6 +1,16 @@
 # AquaLoop Planner: Product Planning and Pricing Tool
 
-Innovation & Entrepreneurship, Assignment 2.
+**Innovation & Entrepreneurship — Assignment 2**
+
+**Group Members:**
+| Name | Student ID |
+|---|---|
+| Malik Umar Awan | F2024376083 |
+| Khizar Rehman | F2024376070 |
+| Madikh Younas | F2024376077 |
+| Muhammad Abdullah | F2024376099 |
+
+---
 
 **Product:** AquaLoop, a self-cleaning UV-C water bottle that sterilises water and its own cap.
 Plain HTML, CSS and JavaScript. No backend, no dependencies. Works on phone and laptop.
