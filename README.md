@@ -20,13 +20,13 @@ Plain HTML, CSS and JavaScript. No backend, no dependencies. Works on phone and 
 | Requirement | Where |
 |---|---|
 | Idea board (add, edit, delete) | Ideas |
-| Weighted scorecard that ranks ideas | Scorecard (weights 1–5, scores 1–10) |
+| Weighted scorecard that Ranks ideas | Scorecard (weights 1–5, scores 1–10) |
 | 7-stage tracker | Stages |
 | Pricing calculator vs competitor | Pricing |
 | Internal and external pricing factors checklist | Factors |
 | Break-even chart (SVG) | Break-even |
 | Direct / indirect / dual distribution picker | Distribution |
-| Print-friendly one-page summary | Summary + "Print summary" (print hides everything else) |
+| Print-friendly One-page summary | Summary + "Print summary" (print hides everything else) |
 | localStorage + JSON export | Automatic save; "Export JSON" button |
 
 ## Formulas
