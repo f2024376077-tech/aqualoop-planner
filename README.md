@@ -9,6 +9,7 @@
 | Khizar Rehman | F2024376070 |
 | Madikh Younas | F2024376077 |
 | Muhammad Abdullah | F2024376099 |
+| Tanya Tanzeen Khan | F2024376183 |
 
 ---
 
@@ -40,5 +41,9 @@ Open `index.html` in a browser.
 Push to GitHub, then Settings → Pages → deploy from the `main` branch root.
 
 ## Demo video outline (2 min)
-1. Add, edit and delete an idea (20s) 2. Change scores and show ranking (20s) 3. Move the stage tracker (10s)
-4. Change prices and show break-even chart (30s) 5. Tick factors, pick distribution (15s) 6. Print summary and export JSON (25s)
+1. Add, edit and delete an idea (20s)
+2. Change scores and show ranking (20s)
+3. Move the stage tracker (10s)
+4. Change prices and show break-even chart (30s)
+5. Tick factors, pick distribution (15s)
+6.  Print summary and export JSON (25s)
